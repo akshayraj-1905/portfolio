@@ -1,9 +1,10 @@
 import { Route, Routes } from 'react-router-dom'
 import Home from './pages/Home'
-import Agence from './pages/Agence'
 import Projects from './pages/Projects'
 import Navbar from './components/Navigation/Navbar'
 import FullScreenNav from './components/Navigation/FullScreenNav'
+import About from './pages/Agence'
+import Contacts from './components/contacts/Contacts'
 
 
 const App = () => {
@@ -13,8 +14,9 @@ const App = () => {
       <FullScreenNav />
       <Routes>
         <Route path='/' element={<Home />} />
-        <Route path='/agence' element={<Agence />} />
+        <Route path='/about' element={<About />} />
         <Route path='/projects' element={<Projects />} />
+        <Route path='/contact' element={<Contacts />} />
       </Routes>
     </div>
   )

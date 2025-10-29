@@ -9,7 +9,7 @@ const Home = () => {
 
 
   return (
-    <div className='text-white'>
+    <div className='text-black'>
       <div className='h-screen w-screen fixed'>
         <Video />
       </div>
